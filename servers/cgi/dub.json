@@ -2,9 +2,10 @@
   "authors": ["Sergei Giniatulin"],
   "copyright": "Copyright © 2023, Sergei Giniatulin",
   "dependencies": {
-    "arsd-official:cgi": "~>12.0.0"
+    "arsd-official:cgi": "~>12.1.2"
   },
   "dflags-ldc": ["-mcpu=native"],
+  "subConfigurations": { "arsd-official:cgi": "embedded_httpd_hybrid" },
   "description": "Arsd.CGI example",
   "license": "proprietary",
   "name": "server"

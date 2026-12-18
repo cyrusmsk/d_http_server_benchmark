@@ -1,0 +1,19 @@
+{
+	"fileVersion": 1,
+	"versions": {
+		"diet-ng": "1.8.4",
+		"mir-linux-kernel": "1.2.1",
+		"openssl": "3.4.0",
+		"openssl-static": "1.0.5+3.0.8",
+		"photon": "0.18.12",
+		"sharded-map": "2.7.0",
+		"stdx-allocator": "2.77.5",
+		"taggedalgebraic": "1.0.1",
+		"vibe-container": "1.7.1",
+		"vibe-core-light": "0.2.5",
+		"vibe-http-light": "0.2.2",
+		"vibe-inet-light": "0.2.3",
+		"vibe-serialization": "1.2.0",
+		"vibe-stream-light": "0.2.2"
+	}
+}

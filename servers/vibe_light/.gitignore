@@ -1,0 +1,17 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/vibe_light
+vibe_light.so
+vibe_light.dylib
+vibe_light.dll
+libvibe_light.a
+vibe_light.a
+vibe_light.lib
+vibe_light-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
